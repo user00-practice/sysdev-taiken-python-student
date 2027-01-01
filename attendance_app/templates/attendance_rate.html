@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}出席率 - 出席管理システム{% endblock %}
+{% block content %}
+<h1>出席率</h1>
+<table>
+    <tr>
+        <th>学籍番号</th>
+        <th>氏名</th>
+        {# ▼1 表のいちばん上に出る、列の名前を足す #}
+    </tr>
+    {% for student, rate in rates %}
+    <tr>
+        <td>{{ student.student_id }}</td>
+        <td>{{ student.name }}</td>
+        {# ▼2 1人分の出席率を足す（受講生の人数だけ、くり返し表示される） #}
+    </tr>
+    {% else %}
+    <tr><td colspan="2">まだ作っていません</td></tr>
+    {% endfor %}
+</table>
+{% endblock %}

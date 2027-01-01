@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}ホーム - 出席管理システム{% endblock %}
+{% block content %}
+<h1>出席管理システム</h1>
+<p>ようこそ、{{ username }}さん。</p>
+<div class="menu-links">
+    <a href="{{ url_for('student.new') }}">① 受講生を登録する</a>
+    <a href="{{ url_for('attendance.new') }}">② 出席を記録する</a>
+    <a href="{{ url_for('attendance.index') }}">③ 出欠一覧を見る</a>
+    <a href="{{ url_for('student.index') }}">④ 受講生一覧を見る</a>
+    <a href="{{ url_for('attendance.rate') }}">⑤ 出席率を見る</a>
+    <a href="{{ url_for('attendance.search') }}">⑥ 学籍番号・日付で検索する</a>
+    <a href="{{ url_for('attendance.export_csv') }}">⑦ 出欠データをCSVでダウンロードする</a>
+</div>
+{% endblock %}

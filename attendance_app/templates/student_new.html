@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}受講生登録 - 出席管理システム{% endblock %}
+{% block content %}
+<h1>受講生登録</h1>
+<form method="post">
+    <div>
+        <label for="student_id">学籍番号</label>
+        <input type="text" id="student_id" name="student_id" required>
+    </div>
+    <div>
+        <label for="name">氏名</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+    <button type="submit">登録する</button>
+</form>
+{% endblock %}

@@ -1,0 +1,18 @@
+# --- Python ---
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.log
+
+# --- PyCharm ---
+.idea/
+
+# --- OS固有 ---
+.DS_Store
+Thumbs.db
+
+# --- 演習固有（アプリが自動で作る、出欠記録のファイル） ---
+instance/
+*.db

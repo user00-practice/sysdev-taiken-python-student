@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}受講生一覧 - 出席管理システム{% endblock %}
+{% block content %}
+<h1>受講生一覧</h1>
+<p><a href="{{ url_for('student.new') }}">+ 受講生を登録する</a></p>
+<table>
+    <tr><th>学籍番号</th><th>氏名</th></tr>
+    {% for s in students %}
+    <tr><td>{{ s.student_id }}</td><td>{{ s.name }}</td></tr>
+    {% else %}
+    <tr><td colspan="2">登録済みの受講生はいません</td></tr>
+    {% endfor %}
+</table>
+{% endblock %}
